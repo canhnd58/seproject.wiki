@@ -10,8 +10,6 @@ match section.
 | category | YES | The category of the challenge. |
 | opponent_id | YES | The id of the challenged user. |
 
-**Possible errors**: 400, 401, 403, 404
-
 **Response's example**:
 
 ```
@@ -32,8 +30,6 @@ Return list of challenges to which the user is related.
 | status | NO | The status of the returned challenges. It can be 'done', 'not done' or 'done but still new'. |
 | limit | NO | The number of challenge returned. The limit cannot be exceeded than 100. By default, 10 challenges will be returned. |
 
-**Possible errors**: 400, 401
-
 **Response's example**:
 
 ```
@@ -45,8 +41,6 @@ Return list of challenges to which the user is related.
 #### GET api/challenge/:id
 
 Return details information of the challenge.
-
-**Possible errors**: 400, 401
 
 **Response's example**:
 
