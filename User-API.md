@@ -9,8 +9,6 @@ the server will send link to user in Location header of the response.
 | provider | YES | Currently only support 'facebook' |
 | access_token | YES | The access token got from Facebook |
 
-**Possible errors**: 400, 401
-
 #### DELETE api/users/session
 
 Logout from app. After that, any request made with your given access token is
@@ -19,8 +17,6 @@ invalid.
 | Params | Required | Descriptions |
 |--------|----------|--------------|
 | access_token | YES | Your current access token |
-
-**Possible errors**: 400, 401
 
 #### GET api/users/:id
 
@@ -31,8 +27,6 @@ empty, then all the informations will be returned.
 | Params | Required | Descriptions |
 |--------|----------|--------------|
 | fields | NO | List of information you want to get, separated by comma |
-
-**Possible errors**: 400, 404
 
 **Response's example**:
 
@@ -60,16 +54,12 @@ Send list of facebook_id of friends to server.
 | access_token | YES | User's access token |
 | friends | YES | List of facebook id of user's friends |
 
-**Possible errors**: 400, 401, 404
-
 #### GET api/user/:id/friends
 
 Get list of friends of the specified user.
 
 | Params | Required | Description |
 | access_token | YES | User's current access token |
-
-**Possible errors**: 400, 401, 404
 
 **Response's example**:
 
@@ -93,8 +83,6 @@ Get list of friends of the specified user.
 
 Get the mutual information between user with user_id and user with friend_id.
 
-**Possible errors**: 400, 404
-
 **Response's example**:
 
 ```
@@ -114,5 +102,3 @@ Change user's information.
 | access_token | YES | User's current access token |
 | name | NO | New name |
 | avatar | NO | New avatar |
-
-**Possible errors**: 400, 401, 403
