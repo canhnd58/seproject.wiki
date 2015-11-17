@@ -4,8 +4,6 @@ Return list of available categories.
 
 No parameter required.
 
-**Possible errors**: none
-
 **Response's example**:
 
 ```
@@ -33,8 +31,6 @@ questions and answers of the match.
 |--------|----------|--------------|
 | category | YES | Category id of the category |
 | access_token | YES | Your current access token |
-
-**Possible errors**: 400, 401, 404
 
 **Response's example**:
 
@@ -75,8 +71,6 @@ given id. A match can only be access by the user which it is dedicated to.
 |--------|----------|--------------|
 | access_token | YES | Current access token of user |
 
-**Possible errors**: 400, 401, 404
-
 **Response's example**:
 
 ```
@@ -107,8 +101,6 @@ given id. A match can only be access by the user which it is dedicated to.
 #### GET api/match/:id/result
 
 Return result of the match with the specified id.
-
-**Possible errors**: 404
 
 **Response's example**:
 
@@ -141,5 +133,3 @@ well as the access token to server to authenticate.
 | time | YES | Total time |
 | streak | YES | Streak value |
 | answers | YES | An array contains answer_id of selected answers of user |
-
-**Possible errors**: 400, 401, 404
