@@ -1,4 +1,4 @@
-#### GET api/categories
+#### GET `api/categories`
 
 Return list of available categories.
 
@@ -21,16 +21,16 @@ No parameter required.
   ]
 }
 ```
-
-#### POST api/matches
+___
+#### POST `api/matches`
 
 Create new match of the specified category. Return the match id as well as the
 questions and answers of the match.
 
 | Params | Required | Descriptions |
 |--------|----------|--------------|
-| category | YES | Category id of the category |
-| access_token | YES | Your current access token |
+| `category` | YES | Category id of the category |
+| `access_token` | YES | Your current access token |
 
 **Response's example**:
 
@@ -61,15 +61,15 @@ questions and answers of the match.
   ]
 }
 ```
-
-#### GET api/matches/:id
+___
+#### GET `api/matches/:id`
 
 Return the details information (list of questions and answers) of the match with
 given id. A match can only be access by the user which it is dedicated to.
 
 | Params | Required | Descriptions |
 |--------|----------|--------------|
-| access_token | YES | Current access token of user |
+| `access_token` | YES | Current access token of user |
 
 **Response's example**:
 
@@ -97,8 +97,8 @@ given id. A match can only be access by the user which it is dedicated to.
   ]
 }
 ```
-
-#### GET api/match/:id/result
+___
+#### GET `api/match/:id/result`
 
 Return result of the match with the specified id.
 
@@ -119,17 +119,17 @@ Return result of the match with the specified id.
   ]
 }
 ```
-
-#### PATCH api/match/:id
+___
+#### PATCH `api/match/:id`
 
 Send the match's result to the server. The user has to send the match id as
 well as the access token to server to authenticate.
 
 | Params | Required | Descriptions |
 |--------|----------|--------------|
-| access_token | YES | The current access token of user |
-| match_id | YES | The match id of the match |
-| score | YES | Total score of user |
-| time | YES | Total time |
-| streak | YES | Streak value |
-| answers | YES | An array contains answer_id of selected answers of user |
+| `access_token` | YES | The current access token of user |
+| `match_id` | YES | The match id of the match |
+| `score` | YES | Total score of user |
+| `time` | YES | Total time |
+| `streak` | YES | Streak value |
+| `answers` | YES | An array contains answer_id of selected answers of user |
